@@ -8,13 +8,13 @@
 
     #text(size: 16pt)[SE Project\ Documentation]
 
-    #text(size: 26pt)[ProjectName]
+    #text(size: 26pt)[uptimers]
 
-    Semester: Spring 20XX
+    Semester: Spring 2027
     #v(.5cm)
     #image("resources/se-project-logo.png", height: 5cm)
     #v(.5cm)
-    Version: XX.XX \
+    Version: 0.1 \
     Date: #datetime.today().display("[day].[month].[year]") \
     Git Version: #git-description
     #v(.5cm)
@@ -23,11 +23,7 @@
       align: (right, left),
       stroke: none,
       [*Project Team:*], [FirstName LastName],
-      [], [FirstName LastName],
-      [], [FirstName LastName],
-      [], [FirstName LastName],
-      [], [FirstName LastName],
-      [], [FirstName LastName],
+      ..authors.map(n => ([], [#n.name])).join(),
       [], [],
       [*Project Advisor:*], [FirstName LastName],
     )

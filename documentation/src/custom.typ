@@ -1,6 +1,22 @@
 // File containing the commands and definitions
 // that are used throughout this project.
 
+#let authors = (
+  (
+    "Georgiy Shevoroshkin",
+    "Gian-Nicola Marciello",
+    "Joel Obrist",
+    "Kevin Stupar",
+    "Niklas Vogel",
+    "Diego ???",
+  ).map(n => (
+    ("name", n),
+    ("email", n.split(" ").map(lower).join(".") + "@ost.ch"),
+  ).to-dict())
+)
+
+#let project-name = "Uptimers"
+
 // Custom commands
 
 #let todo = it => box(fill: red.transparentize(80%))[

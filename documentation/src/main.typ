@@ -1,11 +1,16 @@
 // Template for SE Project software documentation
 // (c) Georgiy Shevoroshkin 2026
 
-#import "./custom.typ": book
+#import "./custom.typ": authors, project-name, book
 #show: book
 
-#let authors = ["Georgiy Shevoroshkin"]
-#set document()
+#set document(
+  author: authors.map(a => a.name),
+  date: datetime.today(),
+  title: project-name,
+  description: "SE Project",
+  keywords: ("rust", "blazingly fast"),
+)
 
 #include "title-page.typ"
 #page[
@@ -13,7 +18,6 @@
   #outline(title: "Contents")
 ]
 #include "instructions.typ"
-
 
 #context {
   counter(heading).update(0)

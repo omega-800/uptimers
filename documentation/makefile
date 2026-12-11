@@ -9,6 +9,9 @@ gitDescription:
 out:
 	mkdir -p out
 
+develop: out gitDescription
+	trap 'kill 0' SIGINT; zathura out/main.pdf & typst watch --root . src/main.typ out/main.pdf
+
 doc: out gitDescription
 	typst compile --root . src/main.typ out/main.pdf
 
