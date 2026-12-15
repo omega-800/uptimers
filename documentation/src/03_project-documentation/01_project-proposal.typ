@@ -17,24 +17,48 @@
 ==== Availabilities
 
 #table(
-  columns: (auto, ..(2.5em,)*5),
+  columns: (auto, ..(2.5em,) * 5),
   align: center,
   stroke: 0.5pt,
   fill: (x, y) => if y == 5 or y == 10 or y == 11 {
     rgb("#EFEFEF")
   },
-  [Time slot], [Mon], [Tue], [Wed], [Thu], [Fri],
-  [08h00-09h00], [XR], [XR], [XR], [XR], [XR],
-  [09h00-10h00], [XR], [XR], [XR], [XR], [XR],
-  [10h00-11h00], [XR], [XR], [XR], [XR], [XR],
-  [11h00-12h00], [XR], [XR], [XR], [XR], [XR],
-  [12h00-13h00], [XR], [XR], [XR], [XR], [XR],
-  [13h00-14h00], [XR], [XR], [XR], [XR], [XR],
-  [14h00-15h00], [XR], [XR], [XR], [XR], [XR],
-  [15h00-16h00], [XR], [XR], [XR], [XR], [XR],
-  [16h00-17h00], [XR], [XR], [XR], [XR], [XR],
-  [17h00-18h00], [XR], [XR], [XR], [XR], [XR],
-  [18h00-19h00], [XR], [XR], [XR], [XR], [XR],
+  [Time slot], [Mon],
+  [Tue], [Wed],
+  [Thu], [Fri],
+  [08h00-09h00], [XR],
+  [XR], [XR],
+  [XR], [XR],
+  [09h00-10h00], [XR],
+  [XR], [XR],
+  [XR], [XR],
+  [10h00-11h00], [XR],
+  [XR], [XR],
+  [XR], [XR],
+  [11h00-12h00], [XR],
+  [XR], [XR],
+  [XR], [XR],
+  [12h00-13h00], [XR],
+  [XR], [XR],
+  [XR], [XR],
+  [13h00-14h00], [XR],
+  [XR], [XR],
+  [XR], [XR],
+  [14h00-15h00], [XR],
+  [XR], [XR],
+  [XR], [XR],
+  [15h00-16h00], [XR],
+  [XR], [XR],
+  [XR], [XR],
+  [16h00-17h00], [XR],
+  [XR], [XR],
+  [XR], [XR],
+  [17h00-18h00], [XR],
+  [XR], [XR],
+  [XR], [XR],
+  [18h00-19h00], [XR],
+  [XR], [XR],
+  [XR], [XR],
 )
 
 #instructions[
@@ -69,11 +93,17 @@
   want to solve, for whom, and why you think that this is important.
 ]
 
-An open source alternative to uptime robot which monitors services and hosts, 
-sends notifications on certain events and provides a web-UI for the
-administrators of said services to configure the monitoring behavior,
-as well as a public-facing endpoint (and web-UI?) for users to view the 
+An open source alternative to #link("https://uptimerobot.com/")[uptime robot]
+which monitors services and hosts, sends notifications on certain events and
+provides a web-UI for the administrators of said services to configure the monitoring behavior,
+as well as a public-facing endpoint and web-UI for users to view the
 uptime of the services.
+
+The problem to be solved is an essential challenge for all software developers
+and sysadmins -- keeping an eye on the uptime of all running services and noticing
+if something is wrong as soon as it happens. An added bonus for the users is
+that they can see whether the service they're using is currently up or if the
+problem they're facing is client-related.
 
 ==== Proposed Realisation
 
@@ -83,4 +113,10 @@ uptime of the services.
   this point are not binding, but need to be plausible.
 ]
 
-The backend will be written in rust.
+The backend will be written in rust, probably using
+#link("https://www.sea-ql.org/SeaORM/")[sea-orm], which provides seamless
+integration with different Databases (with PostgreSQL being the primary choice 
+in our case) as well as easy-to-use abstractions for ORM, Auth and data-driven 
+REST as well as GraphQL API endpoints.
+The frontends will be written in HTML, TypeScript and SCSS aided by the Vue
+framework.

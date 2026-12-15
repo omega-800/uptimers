@@ -16,6 +16,7 @@
 )
 
 #let project-name = "Uptimers"
+#let date = datetime.today()
 
 // Custom commands
 
@@ -38,10 +39,10 @@
 
 // Uncomment the following to make instructions appear in coloured boxes
 #let instructions = it => block(stroke: green + 2pt, breakable: false, grid(
-  box(fill: green, width: 100%, inset: (y: .5em, x: 1em),
-    text(white)[Instructions]
-  ),
-  box(fill: green.lighten(60%), width: 100%, inset: 1em, it),
+  box(fill: green, width: 100%, inset: (y: .5em, x: 1em), text(
+    white,
+  )[Instructions]),
+  box(fill: green.lighten(60%), width: 100%, inset: (y: .5em, x: 1em), it),
 ))
 
 // Uncomment the following to make instructions appear in colour.
@@ -83,6 +84,13 @@
 }
 
 #let book(body) = {
+  set document(
+    author: authors.map(a => a.name),
+    date: date,
+    title: project-name,
+    description: "SE Project",
+  )
+
   set page(
     paper: "a4",
     margin: (x: 3.25cm, y: 5cm),
@@ -100,11 +108,21 @@
     justify: true,
   )
 
+  show link: it => {
+    underline(offset: 1.5pt, it)
+    if type(it.dest) == str {
+      super(sym.arrow.tr)
+    }
+  }
+  show ref: underline.with(offset: 1.5pt)
+
   set list(indent: 1.5em, marker: (text(1.8em, baseline: .1em)[•], [--]))
   set enum(indent: 1.5em)
 
   show table: block.with(breakable: false)
   set table(gutter: 0pt, inset: (x: .5em, y: .25em))
+  set table.cell(breakable: false)
+  show table.cell.where(y: 0): strong
 
   set heading(numbering: (..) => h-number())
   show heading: set text(weight: "bold")

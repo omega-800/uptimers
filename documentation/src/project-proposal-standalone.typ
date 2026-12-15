@@ -7,7 +7,7 @@
 
 #v(0.5cm)
 
-Date: #datetime.today().display("[day].[month].[year]") \
+Date: #date.display("[day].[month].[year]") \
 Git Version: #git-description
 
 #include "03_project-documentation/01_project-proposal.typ"

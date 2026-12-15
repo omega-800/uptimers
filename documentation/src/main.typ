@@ -4,13 +4,6 @@
 #import "./custom.typ": authors, book, project-name
 #show: book
 
-#set document(
-  author: authors.map(a => a.name),
-  date: datetime.today(),
-  title: project-name,
-  description: "SE Project",
-)
-
 #include "title-page.typ"
 #page[
   #set align(horizon)
