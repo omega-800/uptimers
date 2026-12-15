@@ -4,12 +4,6 @@
 
 *Project name:* #project-name
 
-#instructions[
-  #set par(first-line-indent: 0pt)
-  A short abbreviated name for the proposed project. Should be one word with at
-  most 20 characters in UpperCamelCase. Examples: BorrowApp, TimeTracker.
-]
-
 ==== Team Members
 
 #(
@@ -75,6 +69,12 @@
   want to solve, for whom, and why you think that this is important.
 ]
 
+An open source alternative to uptime robot which monitors services and hosts, 
+sends notifications on certain events and provides a web-UI for the
+administrators of said services to configure the monitoring behavior,
+as well as a public-facing endpoint (and web-UI?) for users to view the 
+uptime of the services.
+
 ==== Proposed Realisation
 
 #instructions[
@@ -82,3 +82,5 @@
   frameworks that you plan to use to realise your project. Your choices at
   this point are not binding, but need to be plausible.
 ]
+
+The backend will be written in rust.
