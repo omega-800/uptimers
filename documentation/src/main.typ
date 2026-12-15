@@ -1,7 +1,7 @@
 // Template for SE Project software documentation
 // (c) Georgiy Shevoroshkin 2026
 
-#import "./custom.typ": authors, project-name, book
+#import "./custom.typ": authors, book, project-name
 #show: book
 
 #set document(
@@ -9,7 +9,6 @@
   date: datetime.today(),
   title: project-name,
   description: "SE Project",
-  keywords: ("rust", "blazingly fast"),
 )
 
 #include "title-page.typ"
@@ -18,10 +17,6 @@
   #outline(title: "Contents")
 ]
 #include "instructions.typ"
-
-#context {
-  counter(heading).update(0)
-}
 
 = Management Summary
 

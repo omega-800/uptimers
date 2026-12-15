@@ -12,14 +12,18 @@
 
 ==== Team Members
 
-#authors.map(a=>[
-  + #a.name (#link("mailto:" + a.email, a.email))
-]).join()
+#(
+  authors
+    .map(a => [
+      + #a.name (#link("mailto:" + a.email, a.email))
+    ])
+    .join()
+)
 
 ==== Availabilities
 
 #table(
-  columns: 6,
+  columns: (auto, ..(2.5em,)*5),
   align: center,
   stroke: 0.5pt,
   fill: (x, y) => if y == 5 or y == 10 or y == 11 {
@@ -40,10 +44,8 @@
 )
 
 #instructions[
-  #par(first-line-indent: 0pt)[
-    Please mark ALL time slots during which every team member can attend review
-    meetings.
-  ]
+  Please mark ALL time slots during which every team member can attend review
+  meetings.
 
   #table(
     columns: 2,
@@ -69,7 +71,6 @@
 ==== Vision
 
 #instructions[
-  #set par(first-line-indent: 0pt)
   A short (1-2 paragraph) description of your project idea: the problem you
   want to solve, for whom, and why you think that this is important.
 ]
@@ -77,7 +78,6 @@
 ==== Proposed Realisation
 
 #instructions[
-  #set par(first-line-indent: 0pt)
   A short (1 paragraph) description of the technologies, languages and
   frameworks that you plan to use to realise your project. Your choices at
   this point are not binding, but need to be plausible.
