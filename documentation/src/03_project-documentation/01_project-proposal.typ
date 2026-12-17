@@ -37,6 +37,7 @@
   [18h00-19h00], [XR],   [-],    [XO],   [-],    [-],
 )
 
+/*
 #instructions[
   Please mark ALL time slots during which every team member can attend review
   meetings.
@@ -61,13 +62,16 @@
   person on campus, during regular working hours (08h-12h, 13h-17h) to be
   eligible to form a team.
 ]
+*/
 
 ==== Vision
 
+/*
 #instructions[
   A short (1-2 paragraph) description of your project idea: the problem you
   want to solve, for whom, and why you think that this is important.
 ]
+*/
 
 An open source alternative to #link("https://uptimerobot.com/")[uptime robot]
 which monitors services and hosts, sends notifications on certain events and
@@ -83,16 +87,16 @@ problem they're facing is client-related.
 
 ==== Proposed Realisation
 
+/*
 #instructions[
   A short (1 paragraph) description of the technologies, languages and
   frameworks that you plan to use to realise your project. Your choices at
   this point are not binding, but need to be plausible.
 ]
+*/
 
 The backend will be written in rust, probably using
 #link("https://www.sea-ql.org/SeaORM/")[sea-orm], which provides seamless
 integration with different Databases (with PostgreSQL being the primary choice
 in our case) as well as easy-to-use abstractions for ORM, Auth and data-driven
-REST as well as GraphQL API endpoints.
-The frontends will be written in HTML, TypeScript and SCSS aided by the Vue
-framework.
+API endpoints. The frontends will be written in TypeScript and React.
