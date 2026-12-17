@@ -95,8 +95,5 @@ problem they're facing is client-related.
 ]
 */
 
-The backend will be written in rust, probably using
-#link("https://www.sea-ql.org/SeaORM/")[sea-orm], which provides seamless
-integration with different Databases (with PostgreSQL being the primary choice
-in our case) as well as easy-to-use abstractions for ORM, Auth and data-driven
-API endpoints. The frontends will be written in TypeScript and React.
+The backend will be written in java. The frontends will be written in 
+TypeScript and React.
