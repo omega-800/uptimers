@@ -95,5 +95,8 @@ problem they're facing is client-related.
 ]
 */
 
-The backend will be written in java. The frontends will be written in 
-TypeScript and React.
+
+The frontends will be written in HTML, TypeScript and React.
+The backend consists of a Java Spring Boot API with an ORM and a Database (eg. Postgres).
+Deployment will probably be done using docker.
+
