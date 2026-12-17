@@ -8,7 +8,7 @@
     "Joel Obrist",
     "Kevin Stupar",
     "Niklas Vogel",
-    "Diego ???",
+    "Diego Fantino",
   ).map(n => (
     ("name", n),
     ("email", n.split(" ").map(lower).join(".") + "@ost.ch"),
